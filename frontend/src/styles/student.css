@@ -1,0 +1,126 @@
+/* Container */
+.students-container {
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  margin: 20px;
+}
+
+.students-container h2 {
+  color: #1e293b;
+  margin-bottom: 25px;
+  font-size: 24px;
+  border-left: 5px solid #2563eb;
+  padding-left: 15px;
+}
+
+/* Search Input */
+.search {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 15px;
+  margin-bottom: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Form Styles */
+.student-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.student-form input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.student-form button {
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.student-form button:hover {
+  background: #1d4ed8;
+}
+
+.student-form button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Table Styles */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.student-table th {
+  background: #f1f5f9;
+  color: #475569;
+  text-align: left;
+  padding: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.student-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #1e293b;
+  font-size: 14px;
+}
+
+.student-table tr:hover {
+  background: #f8fafc;
+}
+
+/* Action Buttons */
+.edit-btn {
+  background: #f484dd;
+  color: #1e293b;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.delete-btn {
+  background: #f4ae3d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.edit-btn:hover { background: #da93de; }
+.delete-btn:hover { background: #e28b21; }
