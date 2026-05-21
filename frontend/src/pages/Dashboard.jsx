@@ -5,7 +5,7 @@ import Navbar from "../components/Navbar";
 import "../styles/dashboard.css";
 
 function Dashboard() {
-  const [stats, setStats] = useState({ students: 0, teachers: 0 });
+  const [stats, setStats] = useState({ students: 0, teachers: 0 , subjects: 0});
 
   useEffect(() => {
     const fetchStats = async () => {
@@ -36,7 +36,7 @@ function Dashboard() {
             </div>
             <div className="stat-card">
               <h3>Subject</h3>
-              <p>{stats.subject}</p>
+              <p>{stats.subjects || 0}</p>
             </div>
           </div>
         </div>

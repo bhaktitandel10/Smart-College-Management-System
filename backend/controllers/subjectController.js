@@ -1,6 +1,6 @@
 const Subject = require("../models/Subject");
 
-// ➕ Add Subject (Admin only ideally)
+//  Add Subject (Admin only ideally)
 exports.addSubject = async (req, res) => {
   try {
     const { name, teacherId } = req.body;
@@ -16,7 +16,7 @@ exports.addSubject = async (req, res) => {
   }
 };
 
-// 📄 Get Subjects (ROLE BASED 🔥)
+//  Get Subjects (ROLE BASED 🔥)
 exports.getSubjects = async (req, res) => {
   try {
     let subjects;
@@ -42,7 +42,7 @@ exports.getSubjects = async (req, res) => {
   }
 };
 
-// ❌ Delete Subject (Admin only ideally)
+//  Delete Subject (Admin only ideally)
 exports.deleteSubject = async (req, res) => {
   try {
     await Subject.findByIdAndDelete(req.params.id);

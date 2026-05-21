@@ -13,4 +13,4 @@ router.post("/", authMiddleware, roleMiddleware("admin"), addSubject);
 router.get("/", authMiddleware, getSubjects);
 router.delete("/:id", authMiddleware, roleMiddleware("admin"), deleteSubject);
 
-module.exports = router;
+module.exports = router; 

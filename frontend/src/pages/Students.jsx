@@ -8,7 +8,7 @@ function Students() {
   const [form, setForm] = useState({
     name: "",
     email: "",
-    course: ""
+    grade: ""
   });
 
   const [editId, setEditId] = useState(null);
@@ -58,7 +58,7 @@ function Students() {
         toast.success("Student added");
       }
 
-      setForm({ name: "", email: "", course: "" });
+      setForm({ name: "", email: "", grade: "" });
       fetchStudents();
     } catch (err) {
       toast.error("Error occurred");
@@ -115,9 +115,9 @@ function Students() {
             onChange={(e) => setForm({ ...form, email: e.target.value })}
           />
           <input
-            placeholder="Course"
-            value={form.course}
-            onChange={(e) => setForm({ ...form, course: e.target.value })}
+            placeholder="grade"
+            value={form.grade}
+            onChange={(e) => setForm({ ...form, grade: e.target.value })}
           />
 
           <button disabled={loading}>
@@ -132,7 +132,7 @@ function Students() {
           <tr>
             <th>Name</th>
             <th>Email</th>
-            <th>Course</th>
+            <th>grade</th>
             {user.role === "admin" && <th>Action</th>}
           </tr>
         </thead>
@@ -142,7 +142,7 @@ function Students() {
             <tr key={s._id}>
               <td>{s.name}</td>
               <td>{s.email}</td>
-              <td>{s.course}</td>
+              <td>{s.grade}</td>
 
               {user.role === "admin" && (
                 <td>
@@ -152,7 +152,7 @@ function Students() {
                       setForm({
                         name: s.name,
                         email: s.email,
-                        course: s.course
+                        grade: s.grade
                       });
                       setEditId(s._id);
                     }}

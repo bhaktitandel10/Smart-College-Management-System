@@ -7,14 +7,14 @@ function Teachers() {
   const [form, setForm] = useState({
     name: "",
     email: "",
-    subject: ""
+    subject: "",
   });
 
   const token = localStorage.getItem("token");
 
   const fetchTeachers = async () => {
     const res = await axios.get("http://localhost:1001/api/teachers", {
-      headers: { Authorization: `Bearer ${token}` }
+      headers: { Authorization: `Bearer ${token}` },
     });
     setTeachers(res.data);
   };
@@ -27,7 +27,7 @@ function Teachers() {
     e.preventDefault();
 
     await axios.post("http://localhost:1001/api/teachers", form, {
-      headers: { Authorization: `Bearer ${token}` }
+      headers: { Authorization: `Bearer ${token}` },
     });
 
     setForm({ name: "", email: "", subject: "" });
@@ -36,7 +36,7 @@ function Teachers() {
 
   const handleDelete = async (id) => {
     await axios.delete(`http://localhost:1001/api/teachers/${id}`, {
-      headers: { Authorization: `Bearer ${token}` }
+      headers: { Authorization: `Bearer ${token}` },
     });
 
     fetchTeachers();

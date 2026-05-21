@@ -7,8 +7,8 @@ const subjectSchema = new mongoose.Schema({
   },
   teacherId: {
     type: mongoose.Schema.Types.ObjectId,
-    ref: "Teacher"// User before Teacher
+    ref: "User"// User before Teacher
   }
 }, { timestamps: true });
 
-module.exports = mongoose.model("Subject", subjectSchema);
+module.exports = mongoose.model("Subject", subjectSchema); 

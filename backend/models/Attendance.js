@@ -3,7 +3,12 @@ const mongoose = require("mongoose");
 const attendanceSchema = new mongoose.Schema({
   studentId: {
     type: mongoose.Schema.Types.ObjectId,
-    ref: "Student",
+    ref: "User", // Points to User model (where role is 'student')
+    required: true
+  },
+  teacherId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: "User", // Points to the teacher who took attendance
     required: true
   },
   subjectId: {
@@ -11,13 +16,13 @@ const attendanceSchema = new mongoose.Schema({
     ref: "Subject",
     required: true
   },
-  date: {
-    type: Date,
-    default: Date.now
-  },
   status: {
     type: String,
-    enum: ["present", "absent"],
+    enum: ["Present", "Absent"],
+    default: "Present"
+  },
+  date: {
+    type: String, // Format: YYYY-MM-DD
     required: true
   }
 }, { timestamps: true });

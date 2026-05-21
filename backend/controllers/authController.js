@@ -54,7 +54,7 @@ exports.login = async (req, res) => {
       return res.status(400).json({ message: "Invalid password" });
     }
 
-    // 🔥 CREATE TOKEN
+    // CREATE TOKEN
     const token = jwt.sign(
       {
         id: user._id,

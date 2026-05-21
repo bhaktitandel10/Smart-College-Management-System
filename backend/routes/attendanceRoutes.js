@@ -10,3 +10,4 @@ router.post("/", authMiddleware, markAttendance);
 router.get("/", authMiddleware, getAttendance);
 
 module.exports = router;
+
